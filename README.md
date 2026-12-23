@@ -116,4 +116,5 @@
 |  |
 | ------- |
 | [0175-combine-two-tables](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/0175-combine-two-tables) |
+| [0176-second-highest-salary](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/0176-second-highest-salary) |
 <!---LeetCode Topics End-->
