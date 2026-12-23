@@ -112,4 +112,8 @@
 | [0020-valid-parentheses](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/0020-valid-parentheses) |
 | [1021-remove-outermost-parentheses](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+## Database
+|  |
+| ------- |
+| [0175-combine-two-tables](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/0175-combine-two-tables) |
 <!---LeetCode Topics End-->
