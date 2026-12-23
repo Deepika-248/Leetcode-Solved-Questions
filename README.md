@@ -32,6 +32,7 @@
 | [0125-valid-palindrome](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/0344-reverse-string) |
+| [0434-number-of-segments-in-a-string](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/0434-number-of-segments-in-a-string) |
 | [1021-remove-outermost-parentheses](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1903-largest-odd-number-in-string](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/1903-largest-odd-number-in-string) |
