@@ -8,6 +8,7 @@
 | [0009-palindrome-number](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/0009-palindrome-number) |
 | [0012-integer-to-roman](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/0013-roman-to-integer) |
+| [0066-plus-one](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/0066-plus-one) |
 | [0189-rotate-array](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/0268-missing-number) |
 | [0507-perfect-number](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/0507-perfect-number) |
@@ -57,6 +58,7 @@
 | [0014-longest-common-prefix](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/0014-longest-common-prefix) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0053-maximum-subarray](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/0053-maximum-subarray) |
+| [0066-plus-one](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/0066-plus-one) |
 | [0169-majority-element](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/0189-rotate-array) |
 | [0229-majority-element-ii](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/0229-majority-element-ii) |
