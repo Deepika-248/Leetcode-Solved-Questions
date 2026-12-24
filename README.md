@@ -9,6 +9,7 @@
 | [0012-integer-to-roman](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/0013-roman-to-integer) |
 | [0066-plus-one](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/0066-plus-one) |
+| [0069-sqrtx](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/0268-missing-number) |
 | [0507-perfect-number](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/0507-perfect-number) |
@@ -78,6 +79,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0069-sqrtx](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/0069-sqrtx) |
 | [0268-missing-number](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/0268-missing-number) |
 ## Bit Manipulation
 |  |
@@ -121,4 +123,8 @@
 | [0176-second-highest-salary](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/0176-second-highest-salary) |
 | [0182-duplicate-emails](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/0182-duplicate-emails) |
 | [0584-find-customer-referee](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/0584-find-customer-referee) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
