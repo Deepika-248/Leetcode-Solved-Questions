@@ -14,6 +14,7 @@
 | [0231-power-of-two](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/0268-missing-number) |
 | [0342-power-of-four](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/0342-power-of-four) |
+| [0412-fizz-buzz](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/0412-fizz-buzz) |
 | [0507-perfect-number](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/0507-perfect-number) |
 | [1903-largest-odd-number-in-string](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/1903-largest-odd-number-in-string) |
 ## Two Pointers
@@ -36,6 +37,7 @@
 | [0125-valid-palindrome](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/0344-reverse-string) |
+| [0412-fizz-buzz](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/0412-fizz-buzz) |
 | [0434-number-of-segments-in-a-string](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/0434-number-of-segments-in-a-string) |
 | [1021-remove-outermost-parentheses](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
@@ -136,4 +138,8 @@
 | ------- |
 | [0231-power-of-two](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/0231-power-of-two) |
 | [0342-power-of-four](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/0342-power-of-four) |
+## Simulation
+|  |
+| ------- |
+| [0412-fizz-buzz](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/0412-fizz-buzz) |
 <!---LeetCode Topics End-->
