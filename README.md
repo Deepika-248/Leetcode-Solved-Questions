@@ -13,6 +13,7 @@
 | [0189-rotate-array](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/0268-missing-number) |
+| [0342-power-of-four](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/0342-power-of-four) |
 | [0507-perfect-number](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/0507-perfect-number) |
 | [1903-largest-odd-number-in-string](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/1903-largest-odd-number-in-string) |
 ## Two Pointers
@@ -87,6 +88,7 @@
 | ------- |
 | [0231-power-of-two](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/0268-missing-number) |
+| [0342-power-of-four](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/0342-power-of-four) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -133,4 +135,5 @@
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/0231-power-of-two) |
+| [0342-power-of-four](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/0342-power-of-four) |
 <!---LeetCode Topics End-->
