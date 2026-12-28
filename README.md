@@ -130,6 +130,7 @@
 | [0182-duplicate-emails](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/0182-duplicate-emails) |
 | [0197-rising-temperature](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/0197-rising-temperature) |
 | [0584-find-customer-referee](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/0584-find-customer-referee) |
+| [0595-big-countries](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/0595-big-countries) |
 ## Newton's Method
 |  |
 | ------- |
