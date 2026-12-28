@@ -11,6 +11,7 @@
 | [0066-plus-one](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/0189-rotate-array) |
+| [0231-power-of-two](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/0268-missing-number) |
 | [0507-perfect-number](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/0507-perfect-number) |
 | [1903-largest-odd-number-in-string](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/1903-largest-odd-number-in-string) |
@@ -84,6 +85,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0231-power-of-two](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/0268-missing-number) |
 ## Divide and Conquer
 |  |
@@ -127,4 +129,8 @@
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/0069-sqrtx) |
+## Recursion
+|  |
+| ------- |
+| [0231-power-of-two](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/0231-power-of-two) |
 <!---LeetCode Topics End-->
