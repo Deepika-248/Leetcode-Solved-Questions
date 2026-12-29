@@ -37,6 +37,7 @@
 | [0125-valid-palindrome](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/0344-reverse-string) |
+| [0389-find-the-difference](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/0389-find-the-difference) |
 | [0412-fizz-buzz](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/0412-fizz-buzz) |
 | [0434-number-of-segments-in-a-string](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/0434-number-of-segments-in-a-string) |
 | [0796-rotate-string](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/0796-rotate-string) |
@@ -54,6 +55,7 @@
 | [0229-majority-element-ii](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/0268-missing-number) |
+| [0389-find-the-difference](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/0389-find-the-difference) |
 ## Greedy
 |  |
 | ------- |
@@ -83,6 +85,7 @@
 | [0229-majority-element-ii](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/0268-missing-number) |
+| [0389-find-the-difference](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/0389-find-the-difference) |
 ## Binary Search
 |  |
 | ------- |
@@ -94,6 +97,7 @@
 | [0231-power-of-two](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/0268-missing-number) |
 | [0342-power-of-four](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/0342-power-of-four) |
+| [0389-find-the-difference](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/0389-find-the-difference) |
 ## Divide and Conquer
 |  |
 | ------- |
