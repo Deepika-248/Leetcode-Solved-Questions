@@ -41,6 +41,7 @@
 | [0434-number-of-segments-in-a-string](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/0434-number-of-segments-in-a-string) |
 | [0796-rotate-string](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/0796-rotate-string) |
 | [1021-remove-outermost-parentheses](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/1021-remove-outermost-parentheses) |
+| [1528-shuffle-string](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/1528-shuffle-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1903-largest-odd-number-in-string](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/1903-largest-odd-number-in-string) |
 ## Hash Table
@@ -70,6 +71,7 @@
 | [0229-majority-element-ii](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/0283-move-zeroes) |
+| [1528-shuffle-string](https://github.com/Deepika-248/Leetcode-Solved-Questions/tree/master/1528-shuffle-string) |
 ## Trie
 |  |
 | ------- |
